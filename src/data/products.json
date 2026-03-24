@@ -1,0 +1,140 @@
+{
+  "products": [
+    {
+      "id": "spot",
+      "slug": "spot",
+      "name": "Spot",
+      "tagline": "The agile mobile robot",
+      "description": "Spot is a four-legged robot designed for inspection, data collection, and safe remote operation in environments that are challenging or dangerous for people.",
+      "heroVideo": "https://assets.bostondynamics.com/videos/spot/spot_overview.mp4",
+      "heroFallbackImage": "https://placehold.co/1920x1080/0B0B0B/333?text=Spot",
+      "features": [
+        {
+          "title": "Autonomous Navigation",
+          "description": "Navigate complex terrain and obstacles with advanced perception."
+        },
+        {
+          "title": "360° Sensing",
+          "description": "Cameras and sensors for full situational awareness."
+        },
+        {
+          "title": "Payload Options",
+          "description": "Customize with arms, sensors, and payloads for your use case."
+        },
+        {
+          "title": "Remote Operation",
+          "description": "Control from anywhere with low-latency connectivity."
+        }
+      ],
+      "specs": {
+        "weight": "32 kg (70 lb)",
+        "maxSpeed": "1.6 m/s",
+        "runtime": "90 min",
+        "payload": "14 kg"
+      },
+      "useCases": ["Inspection", "Security", "Research", "Construction", "Oil & Gas"]
+    },
+    {
+      "id": "atlas",
+      "slug": "atlas",
+      "name": "Atlas",
+      "tagline": "The world's most dynamic humanoid",
+      "description": "Atlas is a research platform designed to push the limits of whole-body mobility. It demonstrates advanced agility and human-like movement.",
+      "heroVideo": "https://assets.bostondynamics.com/videos/atlas/atlas_overview.mp4",
+      "heroFallbackImage": "https://placehold.co/1920x1080/0B0B0B/333?text=Atlas",
+      "features": [
+        {
+          "title": "Humanoid Form",
+          "description": "Designed to operate in spaces built for people."
+        },
+        {
+          "title": "Dynamic Movement",
+          "description": "Running, jumping, and parkour-level agility."
+        },
+        {
+          "title": "Manipulation",
+          "description": "Hands and arms for object manipulation and tool use."
+        },
+        {
+          "title": "Research Platform",
+          "description": "Advancing the frontier of robotics research."
+        }
+      ],
+      "specs": {
+        "weight": "89 kg (196 lb)",
+        "height": "1.5 m",
+        "degreesOfFreedom": "28",
+        "vision": "RGB-D + LiDAR"
+      },
+      "useCases": ["Research", "Logistics", "Disaster Response", "Future Applications"]
+    },
+    {
+      "id": "stretch",
+      "slug": "stretch",
+      "name": "Stretch",
+      "tagline": "Warehouse robot that unloads trucks",
+      "description": "Stretch is a mobile robot that unloads trucks and builds pallets. It's designed for warehouse and logistics environments.",
+      "heroVideo": "https://assets.bostondynamics.com/videos/stretch/stretch_overview.mp4",
+      "heroFallbackImage": "https://placehold.co/1920x1080/0B0B0B/333?text=Stretch",
+      "features": [
+        {
+          "title": "Truck Unloading",
+          "description": "Automatically unload floor-loaded trailers and containers."
+        },
+        {
+          "title": "Pallet Building",
+          "description": "Build and break down pallets with precision."
+        },
+        {
+          "title": "Mobile Base",
+          "description": "Moves between trucks and staging areas autonomously."
+        },
+        {
+          "title": "Easy Integration",
+          "description": "Works with existing WMS and warehouse workflows."
+        }
+      ],
+      "specs": {
+        "payload": "23 kg per case",
+        "reach": "2.1 m",
+        "cycleTime": "~800 cases/8 hr",
+        "footprint": "Compact for trailer access"
+      },
+      "useCases": ["Warehousing", "Distribution", "E-commerce", "Retail"]
+    },
+    {
+      "id": "orbit",
+      "slug": "orbit",
+      "name": "Orbit",
+      "tagline": "Software for robot fleet management",
+      "description": "Orbit is the software platform that enables you to manage, deploy, and scale your fleet of Boston Dynamics robots.",
+      "heroVideo": "https://assets.bostondynamics.com/videos/orbit/orbit_overview.mp4",
+      "heroFallbackImage": "https://placehold.co/1920x1080/0B0B0B/333?text=Orbit",
+      "features": [
+        {
+          "title": "Fleet Management",
+          "description": "Monitor and control multiple robots from a single dashboard."
+        },
+        {
+          "title": "Mission Planning",
+          "description": "Schedule and automate recurring inspections and tasks."
+        },
+        {
+          "title": "Data & Analytics",
+          "description": "Collect, store, and analyze data from your robot fleet."
+        },
+        {
+          "title": "Integrations",
+          "description": "Connect with existing enterprise systems and workflows."
+        }
+      ],
+      "specs": {
+        "platform": "Cloud & on-premise",
+        "scalability": "Unlimited robots",
+        "api": "REST & SDK",
+        "security": "Enterprise-grade"
+      },
+      "useCases": ["Fleet Operations", "Asset Management", "Analytics", "Automation"]
+    }
+  ]
+}

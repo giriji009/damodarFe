@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Boston Dynamics Clone – Premium Robotics Website
 
-## Getting Started
+A production-ready React (Next.js) website that replicates the design, layout, animations, and UX of bostondynamics.com—dark, futuristic, cinematic, with smooth animations and video storytelling.
 
-First, run the development server:
+## Tech Stack
+
+- **React** with **Next.js 16** (App Router)
+- **Tailwind CSS** for styling
+- **Framer Motion** for UI animations (fade, slide, stagger)
+- **GSAP + ScrollTrigger** for scroll-based and parallax effects
+- **Lenis** for smooth scrolling
+- Fully responsive (mobile, tablet, desktop)
+
+## Pages
+
+| Page | Route |
+|------|--------|
+| Home | `/` |
+| Products | `/products` |
+| Product detail (Spot, Atlas, Stretch, Orbit) | `/products/[slug]` |
+| Solutions | `/solutions` |
+| Industries | `/industries` |
+| Customers | `/customers` |
+| Company / About | `/company` |
+| Careers | `/careers` |
+| Contact / Sales | `/contact` |
+
+## Design System
+
+- **Background:** `#0B0B0B` / `#111`
+- **Text:** `#FFFFFF` / `#CCCCCC`
+- **Accent:** subtle blue/gray
+- Bold headings, minimal copy, clean sans-serif (Geist/Inter style)
+- Full-width sections, large spacing, grid layouts, cinematic visuals
+
+## Key Components
+
+- **Navbar** – Transparent by default, solid on scroll; sticky; mega menu for Products
+- **Footer** – Links to products, company, solutions
+- **VideoHero** – Full-viewport video hero with overlay, title, subtitle, CTA
+- **SectionWrapper** – Consistent section padding
+- **ProductCard** – Product grid cards with hover
+- **FeatureGrid** – Feature list with optional icons
+- **CTASection** – Call-to-action block
+- **AnimatedText** – Fade/slide text on scroll
+- **ScrollReveal** – Scroll-triggered reveal (Framer Motion)
+- **ParallaxSection** – Parallax depth (Framer Motion)
+- **ScrollTriggerWrapper** – GSAP ScrollTrigger animations
+
+## Running the Project
 
 ```bash
+cd boston-dynamics-clone
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Assets
 
-To learn more about Next.js, take a look at the following resources:
+- **Videos:** Hero sections use sample URLs (e.g. Google sample videos). Replace with your own MP4/WebM in `src/data/products.json` and page-level `videoSrc` props.
+- **Images:** Product and hero images use placeholder URLs. Replace with real assets and update `next.config.ts` `images.remotePatterns` if needed.
+- **Product data:** Edit `src/data/products.json` for Spot, Atlas, Stretch, Orbit (copy, media, specs, use cases).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Performance
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Lazy loading for images/videos where applicable
+- Code splitting via Next.js
+- Optimized fonts (Geist) via `next/font`
+- Smooth scroll and scroll-driven animations (Lenis + GSAP) for a premium feel
 
-## Deploy on Vercel
+## Notes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- No blog section (per requirements).
+- Contact form is client-side only; wire to your backend or form service as needed.
+- Replace placeholder video/image URLs and product copy for production.
